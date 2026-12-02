@@ -1,0 +1,29 @@
+Embeddings
+
+An embedding is a numerical representation of data. In natural language processing, an embedding represents text as a vector of numbers. The purpose of an embedding is to capture meaningful relationships between pieces of information.
+
+Traditional keyword search looks for exact words or related text patterns. Semantic search uses embeddings to compare the meaning of a query with the meaning of stored documents.
+
+An embedding model receives text as input and produces a vector. The vector may contain hundreds or thousands of numerical dimensions. Each dimension contributes to the representation learned by the model.
+
+Texts with similar meanings tend to produce embeddings that are closer together in vector space. For example, the sentences "How do I create an API?" and "How can I build a web API?" may contain different words but have similar meanings.
+
+Similarity can be measured using mathematical distance functions. Cosine similarity measures the angle between two vectors. Euclidean distance measures the straight-line distance between points in vector space.
+
+Sentence Transformers is a Python library that provides models for generating sentence and paragraph embeddings. A model can encode a list of texts into numerical vectors.
+
+A common embedding workflow begins by loading documents. The documents are divided into chunks. Each chunk is passed through an embedding model. The resulting vectors are stored in a vector database along with the original text and metadata.
+
+Queries are embedded using the same model used to embed the stored documents. The query vector is compared with stored vectors. The system returns the chunks whose vectors are most similar to the query.
+
+Embeddings are useful because they allow search systems to identify relationships based on meaning rather than exact wording. A user does not necessarily need to use the same terminology that appears in a document.
+
+Embedding models have limitations. They can produce imperfect representations, and their effectiveness depends on the model, language, domain, and quality of the source text.
+
+Chunk size can affect embedding quality. If a chunk is too small, it may not contain enough context to represent a concept. If a chunk is too large, it may contain multiple unrelated concepts and produce a less precise representation.
+
+Overlap between chunks can preserve information that appears near the boundary between two chunks. For example, if a sentence begins near the end of one chunk and continues into the next, overlap can help ensure that the full idea is represented.
+
+Embedding models are widely used in semantic search, recommendation systems, clustering, document classification, question answering, and retrieval-augmented generation.
+
+The choice of embedding model should depend on the application's requirements. Factors include model size, language support, performance, memory usage, and the type of text being searched.

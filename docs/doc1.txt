@@ -1,0 +1,29 @@
+Python Fundamentals
+
+Python is a high-level programming language designed to be readable and relatively easy to learn. It is widely used for web development, automation, data analysis, artificial intelligence, machine learning, and scripting. Python programs are made from instructions that the interpreter executes in order.
+
+Variables allow programs to store information for later use. A variable can contain a string, integer, floating-point number, Boolean value, list, dictionary, or another Python object. Python uses dynamic typing, which means a variable does not need to be declared with a specific type before it is assigned a value.
+
+Strings represent text. Integers represent whole numbers, while floating-point values represent numbers containing decimal values. Boolean values are either True or False and are commonly used in conditional logic.
+
+Lists are ordered collections that can contain multiple values. A list can contain strings, numbers, objects, or even other lists. Dictionaries store information as key-value pairs and are useful when data needs to be accessed using descriptive keys.
+
+Conditional statements allow a program to make decisions. The if statement executes code when a condition is true. elif provides additional conditions, while else provides code that runs when none of the previous conditions are true.
+
+Loops allow code to be repeated. A for loop is commonly used when iterating through a collection such as a list. A while loop continues executing as long as a condition remains true.
+
+Functions organize reusable pieces of logic. A function can accept parameters and return a result. Functions make programs easier to understand, test, and maintain because related operations can be grouped together.
+
+Python also supports object-oriented programming. Classes define the structure and behavior of objects. An object is an instance of a class. Classes can contain attributes that represent data and methods that represent behavior.
+
+Exceptions provide a way to handle unexpected situations. A try block can contain code that might fail, while except blocks can handle specific errors. Proper exception handling prevents a program from terminating unexpectedly and allows developers to provide useful error messages.
+
+Modules allow Python code to be separated into multiple files. A program can import functions, classes, and variables from another module. Packages organize related modules into directories.
+
+Virtual environments are commonly used to isolate project dependencies. A virtual environment allows a project to install specific package versions without affecting other Python projects on the same computer.
+
+Python packages are commonly installed with pip. A requirements.txt file can list the dependencies needed by a project. Running pip install -r requirements.txt installs the packages listed in that file.
+
+Testing is an important part of Python development. Frameworks such as pytest allow developers to write automated tests that verify whether functions and application endpoints behave correctly.
+
+Python's readability and large ecosystem make it especially useful for artificial intelligence applications. Libraries such as NumPy, pandas, scikit-learn, PyTorch, and sentence-transformers provide tools for numerical computing, machine learning, and natural language processing.

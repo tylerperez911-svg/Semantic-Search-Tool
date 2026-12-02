@@ -1,0 +1,33 @@
+Semantic Search
+
+Semantic search is a search technique that attempts to find information based on meaning rather than exact keyword matches. It is especially useful when users ask questions using different words from the documents they are searching.
+
+A semantic search pipeline begins with a collection of source documents. Each document is divided into smaller chunks. Chunking makes it possible to retrieve specific sections instead of returning an entire document.
+
+Each chunk is converted into an embedding using an embedding model. The embedding is a vector that represents the semantic characteristics of the chunk.
+
+When a user enters a query, the same embedding model converts the query into a vector. The search system compares the query vector with the stored chunk vectors.
+
+The closest vectors are considered the most relevant results. The application can return the top-N results based on their distance or similarity scores.
+
+A relevance threshold can improve search quality by preventing results with very weak similarity from being displayed. If no result meets the threshold, the application can tell the user that no sufficiently relevant information was found.
+
+Source metadata is important in semantic search applications. Each chunk should record the source document and its position within that document. This allows search results to provide useful citations.
+
+Filtering can make semantic search more useful. A user might want to search only documents about databases or only Markdown documents. Metadata can be used to implement these filters.
+
+Chunk size has a major effect on search quality. Smaller chunks can provide precise information but may lack context. Larger chunks contain more context but may combine multiple concepts.
+
+Chunk overlap can reduce information loss at chunk boundaries. A portion of one chunk can be repeated in the next chunk so that related sentences remain connected.
+
+Evaluation is necessary to determine whether a search system is performing well. A set of test queries can be created along with the documents or chunks expected to contain the relevant information.
+
+Precision measures how many retrieved results are relevant. Recall measures how much of the relevant information was successfully retrieved.
+
+A search experiment can compare different chunk sizes. For example, a system might be indexed using 200-character chunks and then using 500-character chunks. The same queries can be tested against both versions.
+
+The results can be compared using relevance judgments, similarity scores, precision, recall, and qualitative inspection.
+
+Semantic search is often used as the retrieval stage of larger AI systems. A retrieval-augmented generation system can retrieve relevant chunks and provide them to a language model as context.
+
+Good semantic search systems combine high-quality source documents, appropriate chunking, effective embedding models, reliable vector storage, and thoughtful evaluation.

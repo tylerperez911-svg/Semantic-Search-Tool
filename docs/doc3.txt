@@ -1,0 +1,29 @@
+FastAPI
+
+FastAPI is a Python web framework designed for building APIs. It is built on top of Starlette for web functionality and Pydantic for data validation. FastAPI uses Python type hints to provide validation, automatic documentation, and improved developer experience.
+
+A FastAPI application begins by creating an instance of the FastAPI class. Routes are then defined using decorators such as @app.get(), @app.post(), @app.put(), and @app.delete().
+
+A route connects an HTTP method and URL path to a Python function. For example, a function decorated with @app.get("/health") can provide a health-check endpoint. When a client sends a GET request to /health, FastAPI calls the associated function and returns its result.
+
+FastAPI automatically converts many Python return values into JSON responses. Returning a dictionary from a route usually produces a JSON object in the HTTP response.
+
+Path parameters allow routes to accept values directly from the URL. A route such as /users/{user_id} can receive a user ID and pass it into the Python function as an argument.
+
+Query parameters provide another way to accept input. FastAPI can determine whether a parameter is a query parameter based on the route function's signature and type annotations.
+
+Pydantic models provide structured request validation. A developer can define a model containing fields such as name, email, and age. FastAPI uses the model to validate incoming JSON data before passing it to the route function.
+
+Validation helps prevent invalid data from reaching application logic. If a client sends a value with the wrong type or leaves out a required field, FastAPI can automatically return a validation error.
+
+FastAPI generates OpenAPI documentation automatically. When the application is running, the interactive documentation is commonly available at /docs. Another documentation interface is available at /redoc.
+
+Uvicorn is commonly used as the ASGI server for running FastAPI applications. A development server can be started with a command such as uvicorn main:app --reload.
+
+Middleware allows functionality to run around requests and responses. CORS middleware is commonly used when a browser-based frontend needs permission to communicate with a backend hosted at another origin.
+
+FastAPI supports asynchronous functions using async and await. Asynchronous routes can be useful when an application spends time waiting for network requests, database operations, or other external services.
+
+FastAPI applications can be tested with FastAPI's TestClient. Automated tests can send requests to routes and verify status codes and response data without requiring the application to be deployed to a production server.
+
+FastAPI is often used for machine learning and artificial intelligence services because it provides validation, documentation, and high performance while remaining relatively simple to develop with.
